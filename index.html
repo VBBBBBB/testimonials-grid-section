@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimonials Grid | Frontend Mentor Challenge</title>
+  <meta name="description" content="What our customers say — testimonials grid section built with CSS Grid." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="grid-layout" aria-label="Customer testimonials">
+
+    <!-- Card 1 — Daniel Clifford (purple, large, col 1-2) -->
+    <article class="card card--purple card--accent" id="card-daniel">
+      <div class="card__header">
+        <img class="card__avatar" src="" alt="Daniel Clifford" id="avatar-daniel" width="40" height="40" />
+        <div class="card__meta">
+          <p class="card__name">Daniel Clifford</p>
+          <p class="card__role">Verified Graduate</p>
+        </div>
+      </div>
+      <blockquote class="card__body">
+        <p class="card__quote">
+          I received a job offer mid-course, and the subjects I learned were current, if not more so, in the company I joined. I honestly feel I got every penny's worth.
+        </p>
+        <p class="card__detail">
+          &ldquo; I was an EMT for many years before I joined the bootcamp. I've been looking to make a transition and Scrimba has this way of lifting you up, connecting you with your own potential and then landing you in a place from which you can reach anything. I was incredibly impressed with the quality of the bootcamp content. The supportive community is second to none and I feel very proud of the bootcamp selection I chose. &rdquo;
+        </p>
+      </blockquote>
+    </article>
+
+    <!-- Card 2 — Jonathan Walters (grey, col 3) -->
+    <article class="card card--grey" id="card-jonathan">
+      <div class="card__header">
+        <img class="card__avatar" src="" alt="Jonathan Walters" id="avatar-jonathan" width="40" height="40" />
+        <div class="card__meta">
+          <p class="card__name">Jonathan Walters</p>
+          <p class="card__role">Verified Graduate</p>
+        </div>
+      </div>
+      <blockquote class="card__body">
+        <p class="card__quote">
+          The team was very supportive and kept me motivated
+        </p>
+        <p class="card__detail">
+          &ldquo; I started as a total newbie with virtually no coding skills. I now work as a mobile engineer for a big company. This was one of the best investments I've made in myself. &rdquo;
+        </p>
+      </blockquote>
+    </article>
+
+    <!-- Card 3 — Jeanette Harmon (white, col 4, row 1-2) -->
+    <article class="card card--white" id="card-jeanette">
+      <div class="card__header">
+        <img class="card__avatar" src="" alt="Jeanette Harmon" id="avatar-jeanette" width="40" height="40" />
+        <div class="card__meta">
+          <p class="card__name">Jeanette Harmon</p>
+          <p class="card__role">Verified Graduate</p>
+        </div>
+      </div>
+      <blockquote class="card__body">
+        <p class="card__quote">
+          An overall wonderful and rewarding experience
+        </p>
+        <p class="card__detail">
+          &ldquo; Thank you for the wonderful experience! I now have a job I really enjoy, and make a good living while doing something I love. The training was the best, and our classmates were all wonderful and super supportive. &rdquo;
+        </p>
+      </blockquote>
+    </article>
+
+    <!-- Card 4 — Patrick Abrams (dark, col 1, row 2) -->
+    <article class="card card--dark" id="card-patrick">
+      <div class="card__header">
+        <img class="card__avatar" src="" alt="Patrick Abrams" id="avatar-patrick" width="40" height="40" />
+        <div class="card__meta">
+          <p class="card__name">Patrick Abrams</p>
+          <p class="card__role">Verified Graduate</p>
+        </div>
+      </div>
+      <blockquote class="card__body">
+        <p class="card__quote">
+          Awesome teaching support from TAs who did the bootcamp themselves. Getting guidance from them and learning from their experiences was easy.
+        </p>
+        <p class="card__detail">
+          &ldquo; The staff seem genuinely concerned about my progress which I find really refreshing. The program gave me the confidence necessary to be able to go out in the world and present myself as a capable junior developer. The standard is above the rest. You will get the personal attention needed to get the job. &rdquo;
+        </p>
+      </blockquote>
+    </article>
+
+    <!-- Card 5 — Kira Whittle (white, col 2-3, row 2) -->
+    <article class="card card--white" id="card-kira">
+      <div class="card__header">
+        <img class="card__avatar" src="" alt="Kira Whittle" id="avatar-kira" width="40" height="40" />
+        <div class="card__meta">
+          <p class="card__name">Kira Whittle</p>
+          <p class="card__role">Verified Graduate</p>
+        </div>
+      </div>
+      <blockquote class="card__body">
+        <p class="card__quote">
+          Such a life-changing experience. Highly recommended!
+        </p>
+        <p class="card__detail">
+          &ldquo; Before joining the bootcamp, I've never written a line of code. I needed some structure from professionals who can help me learn programming step by step. I was encouraged to enroll by a former student of theirs, and it turned out to be a great decision. &rdquo;
+        </p>
+      </blockquote>
+    </article>
+
+  </main>
+
+  <script>
+    // Generate avatar initials as SVG data URIs
+    const avatars = [
+      { id: 'avatar-daniel',   initials: 'DC', bg: '#a775f1', ring: '#c4a0f5' },
+      { id: 'avatar-jonathan', initials: 'JW', bg: '#48556a', ring: '#7b8699' },
+      { id: 'avatar-jeanette', initials: 'JH', bg: '#19202d', ring: '#4a5568' },
+      { id: 'avatar-patrick',  initials: 'PA', bg: '#a775f1', ring: '#7c56c8' },
+      { id: 'avatar-kira',     initials: 'KW', bg: '#19202d', ring: '#4a5568' },
+    ];
+
+    avatars.forEach(({ id, initials, bg, ring }) => {
+      const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'>
+        <circle cx='20' cy='20' r='19' fill='${bg}' stroke='${ring}' stroke-width='2'/>
+        <text x='50%' y='50%' dominant-baseline='central' text-anchor='middle'
+          font-family='Barlow Semi Condensed, sans-serif' font-weight='600'
+          font-size='13' fill='#fff'>${initials}</text>
+      </svg>`;
+      const el = document.getElementById(id);
+      if (el) el.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    });
+  </script>
+</body>
+</html>
